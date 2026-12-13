@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_void">#FF0B0D10</color>
+    <color name="basalt_surface">#FF13171D</color>
+    <color name="regolith_red">#FFD9623F</color>
+</resources>

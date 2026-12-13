@@ -1,0 +1,6 @@
+{
+  "name": "MARS RAW",
+  "description": "Native Android planetary archive for exploring, inspecting, and downloading authentic NASA Mars rover photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

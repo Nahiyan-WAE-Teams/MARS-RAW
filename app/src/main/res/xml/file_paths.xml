@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="mars_downloads" path="downloads/" />
+    <cache-path name="mars_share_cache" path="share/" />
+    <cache-path name="image_cache" path="image_cache/" />
+</paths>

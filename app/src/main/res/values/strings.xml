@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MARS RAW</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="disclaimer_non_affiliation">Independent archive client. Not affiliated with or endorsed by NASA or JPL.</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_settings">Settings</string>
+</resources>
